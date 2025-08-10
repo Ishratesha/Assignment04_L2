@@ -2,7 +2,7 @@ import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 
 export const borrowApi = createApi({
   reducerPath: 'borrowApi',
-  baseQuery: fetchBaseQuery({ baseUrl: 'https://backend-zeta-gray.vercel.app/api' }),
+  baseQuery: fetchBaseQuery({ baseUrl: 'https://library-back-office.onrender.com/api' }),
   tagTypes: ['Borrow'],
   endpoints: (builder) => ({
     borrowBook: builder.mutation({
