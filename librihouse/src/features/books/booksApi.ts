@@ -2,7 +2,7 @@ import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 
 export const booksApi = createApi({
   reducerPath: 'booksApi',
-  baseQuery: fetchBaseQuery({ baseUrl: 'https://backend-zeta-gray.vercel.app/api/' }),
+  baseQuery: fetchBaseQuery({ baseUrl: 'https://library-back-office.onrender.com/api' }),
   tagTypes: ['Books'],
   endpoints: (builder) => ({
     getBooks: builder.query({
